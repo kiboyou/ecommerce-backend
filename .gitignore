@@ -1,3 +1,23 @@
 .env
 node_modules/
 .vscode
+# --- standard ---
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.next/
+dist/
+build/
+out/
+target/
+.env.*
+!.env.example
+.DS_Store
+.idea/
+*.log
+~$*
+.ipynb_checkpoints/
+.pytest_cache/
+mlruns/
